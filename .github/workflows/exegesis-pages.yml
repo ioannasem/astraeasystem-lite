@@ -1,6 +1,15 @@
-name: Publicar Exégesis en Lite
+name: Publicar AstraeaSystem Lite
 on:
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Etiqueta de la edición pública
+        required: true
+        type: string
+      release_sha256:
+        description: Huella SHA-256 verificada del paquete
+        required: true
+        type: string
 permissions:
   contents: read
   pages: write
@@ -19,12 +28,17 @@ jobs:
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
       - name: Obtener la edición estática verificada
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          RELEASE_SHA256: ${{ inputs.release_sha256 }}
         run: |
           set -euo pipefail
-          curl --fail --location --retry 3 'https://github.com/ioannasem/astraeasystem-lite/releases/download/lite-exegesis-352/exegesis-publica.tar.gz' -o /tmp/exegesis-publica.tar.gz
-          echo '2c55a5e0f08974dda59970a722898c5fb73dc75084bfd3cc1fe8f91de460bf79  /tmp/exegesis-publica.tar.gz' | sha256sum --check
+          [[ "$RELEASE_TAG" =~ ^lite-[a-z0-9-]+$ ]]
+          [[ "$RELEASE_SHA256" =~ ^[a-f0-9]{64}$ ]]
+          curl --fail --location --retry 3 "https://github.com/ioannasem/astraeasystem-lite/releases/download/$RELEASE_TAG/exegesis-publica.tar.gz" -o /tmp/lite-site.tar.gz
+          printf '%s  /tmp/lite-site.tar.gz\n' "$RELEASE_SHA256" | sha256sum --check
           mkdir site
-          tar --extract --gzip --file=/tmp/exegesis-publica.tar.gz --directory=site --no-same-owner --no-same-permissions
+          tar --extract --gzip --file=/tmp/lite-site.tar.gz --directory=site --no-same-owner --no-same-permissions
           test -f site/index.html
           test -f site/exegesis-biblica/consultas/index.html
           test -f site/exegesis-biblica/fuentes/index.html
