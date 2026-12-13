@@ -1,0 +1,37 @@
+name: Publicar Exégesis en Lite
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Preparar GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Obtener la edición estática verificada
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 'https://github.com/ioannasem/astraeasystem-lite/releases/download/lite-exegesis-352/exegesis-publica.tar.gz' -o /tmp/exegesis-publica.tar.gz
+          echo '2c55a5e0f08974dda59970a722898c5fb73dc75084bfd3cc1fe8f91de460bf79  /tmp/exegesis-publica.tar.gz' | sha256sum --check
+          mkdir site
+          tar --extract --gzip --file=/tmp/exegesis-publica.tar.gz --directory=site --no-same-owner --no-same-permissions
+          test -f site/index.html
+          test -f site/exegesis-biblica/consultas/index.html
+          test -f site/exegesis-biblica/fuentes/index.html
+      - name: Entregar los archivos a Pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - name: Publicar la edición
+        id: deployment
+        uses: actions/deploy-pages@v4
