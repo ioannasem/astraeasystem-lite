@@ -40,6 +40,11 @@ jobs:
           mkdir site
           tar --extract --gzip --file=/tmp/lite-site.tar.gz --directory=site --no-same-owner --no-same-permissions
           test -f site/index.html
+          if [ -f site/app.js ]; then
+            app_hash=$(sha256sum site/app.js | cut -c1-16)
+            cp site/app.js "site/app-$app_hash.js"
+            sed -i "s|src=\"\./app.js\"|src=\"./app-$app_hash.js\"|" site/index.html
+          fi
           test -f site/exegesis-biblica/consultas/index.html
           test -f site/exegesis-biblica/fuentes/index.html
       - name: Entregar los archivos a Pages
