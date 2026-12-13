@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Edición de lectura de AstraeaSystem: exégesis, bibliografía y un taller interactivo de guematría.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>AstraeaSystem · Edición de lectura</title>
+<link rel="stylesheet" href="./styles.css">
+<script defer src="./data.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" id="skip" href="#main">Ir al contenido</a>
+<div class="shell">
+<header>
+<div class="brand"><span aria-hidden="true">✦</span> AstraeaSystem</div>
+<button type="button" class="lang" id="language" lang="en" aria-label="Read in English">EN</button>
+</header>
+<nav id="tabs" aria-label="Secciones de lectura">
+<button type="button" id="top-textos" data-section="textos">Exégesis</button>
+<button type="button" id="top-fuentes" data-section="fuentes">Bibliografía</button>
+<button type="button" id="top-oraculos" data-section="oraculos">Guematría</button>
+</nav>
+<main id="main" tabindex="-1">
+<noscript><p>Activa JavaScript para navegar por las lecturas. Enable JavaScript to browse the readings.</p></noscript>
+<section id="panel" aria-labelledby="heading"></section>
+</main>
+<footer><span id="rights">© AstraeaSystem. Todos los derechos reservados.</span><a id="beta" href="https://astraeasystem-beta-350-c8a9d.containers.snapdeploy.app/carta-natal">Carta natal en Beta ↗</a></footer>
+</div>
+</body>
+</html>
