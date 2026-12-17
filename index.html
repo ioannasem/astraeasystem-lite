@@ -3,28 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Edición de lectura de AstraeaSystem: exégesis, bibliografía y un taller interactivo de guematría.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
-<title>AstraeaSystem · Edición de lectura</title>
-<link rel="stylesheet" href="./styles.css">
-<script defer src="./data.js"></script>
+<meta name="description" content="AstraeaSystem Lite: calendarios, astronomía práctica, textos y oráculos. Edición educativa en español e inglés.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; font-src 'self'">
+<title>AstraeaSystem Lite</title>
+<link rel="stylesheet" href="./lite-home-indice-20261213.css">
 <script defer src="./app.js"></script>
+<link rel="stylesheet" href="/astraeasystem-lite/assets/tipografia/texto-base-v2.css">
+<link rel="stylesheet" href="/astraeasystem-lite/assets/tipografia/contraste-noche-v1.css">
 </head>
 <body>
 <a class="skip" id="skip" href="#main">Ir al contenido</a>
 <div class="shell">
 <header>
-<div class="brand"><span aria-hidden="true">✦</span> AstraeaSystem</div>
+<a class="brand" href="./"><span aria-hidden="true">✦</span> AstraeaSystem Lite</a>
 <button type="button" class="lang" id="language" lang="en" aria-label="Read in English">EN</button>
 </header>
-<nav id="tabs" aria-label="Secciones de lectura">
-<button type="button" id="top-textos" data-section="textos">Exégesis</button>
-<button type="button" id="top-fuentes" data-section="fuentes">Bibliografía</button>
-<button type="button" id="top-oraculos" data-section="oraculos">Guematría</button>
+<nav id="tabs" aria-label="Secciones de Lite">
+<button type="button" id="top-calendarios" data-section="calendarios">Cartas y Calendarios</button>
+<button type="button" id="top-textos" data-section="textos">Textos</button>
+<button type="button" id="top-oraculos" data-section="oraculos">Oráculos</button>
+<button type="button" id="top-ayuda" data-section="ayuda">Ayuda</button>
 </nav>
 <main id="main" tabindex="-1">
-<noscript><p>Activa JavaScript para navegar por las lecturas. Enable JavaScript to browse the readings.</p></noscript>
-<section id="panel" aria-labelledby="heading"></section>
+<button id="search-open" class="finder-open" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true">⌕</span> <span id="search-open-label">Buscar en Lite</span></button>
+<dialog id="finder" aria-labelledby="finder-title">
+  <div class="finder-head"><h2 id="finder-title">Buscar en Lite</h2><button id="finder-close" type="button" aria-label="Cerrar buscador">×</button></div>
+  <div class="finder-fields">
+    <label for="finder-query" id="finder-label">Taller, texto o fuente</label>
+    <div class="finder-input">
+      <input id="finder-query" type="search" maxlength="160" autocomplete="off" spellcheck="false" autofocus placeholder="Ej.: Enoc, tarot, maya…">
+      <button id="finder-clear" type="button">Borrar</button>
+    </div>
+    <label for="finder-filter" id="finder-filter-label">Sección</label>
+    <select id="finder-filter"></select>
+  </div>
+  <ul id="finder-results" class="finder-results" aria-label="Resultados"></ul>
+  <p id="finder-empty" hidden></p>
+  <div class="finder-nav">
+    <button id="finder-prev" type="button" aria-label="Resultados anteriores">‹</button>
+    <p id="finder-count" role="status" aria-atomic="true"></p>
+    <button id="finder-next" type="button" aria-label="Resultados siguientes">›</button>
+  </div>
+  <p id="finder-privacy" class="finder-note">La búsqueda se hace en tu navegador y no se guarda.</p>
+</dialog>
+<section id="panel" aria-labelledby="heading">
+<p class="kicker">Edición educativa</p><h1 id="heading">Textos</h1>
+<p>Lee los estudios, busca fuentes y practica con testimonios antiguos.</p>
+<ul><li><a href="./exegesis-biblica/">Exégesis bíblica</a></li><li><a href="./audios/">Índice de audios</a></li><li><a href="./bibliografia/">Bibliografía</a></li><li><a href="./filologia-sumeria/">Filología sumeria</a></li></ul>
+</section>
 </main>
 <footer><span id="rights">© AstraeaSystem. Todos los derechos reservados.</span><a id="beta" href="https://astraeasystem-beta-350-c8a9d.containers.snapdeploy.app/carta-natal">Carta natal en Beta ↗</a></footer>
 </div>

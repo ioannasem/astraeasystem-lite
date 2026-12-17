@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Índice de guías narradas, estudios y pasajes de AstraeaSystem Lite.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Audios · AstraeaSystem Lite</title>
+<link rel="stylesheet" href="./audios.css?v=c2fd640227630a">
+<script defer src="./audios-data.js?v=e1ddcc53a3ae26"></script>
+<script defer src="./audios.js?v=9ff060689178db"></script>
+</head>
+<body>
+<a class="skip" href="#main" id="skip">Ir al contenido</a>
+<div class="shell">
+<header>
+<a class="brand" id="home" href="../#es/textos"><span aria-hidden="true">✦</span> AstraeaSystem Lite</a>
+<div class="home-actions">
+<button id="theme" type="button" aria-label="Modo noche">☀</button>
+<button id="language" type="button" lang="en" aria-label="Read in English">EN</button>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<section aria-labelledby="heading">
+ <h1 id="heading">Índice de audios</h1>
+ <p id="intro">Pulsa Escuchar o abre la ficha original. El audio se carga bajo demanda.</p>
+ <div class="filters">
+ <label><span id="query-label">Buscar por título</span><input id="query" type="search" maxlength="160" placeholder="Ej.: Enoc, agua…" autocomplete="off"></label>
+ <label><span id="kind-label">Tipo</span><select id="group"></select></label>
+ </div>
+ <div class="paginator">
+   <button id="prev" type="button" aria-label="Página anterior">‹</button>
+   <span id="status" role="status" aria-atomic="true"></span>
+   <button id="next" type="button" aria-label="Página siguiente">›</button>
+ </div>
+ <ul id="results" aria-labelledby="heading"></ul>
+ <p id="playback-status" class="sr-only" role="status" aria-atomic="true"></p>
+ <p id="empty" hidden>No hay coincidencias. Prueba otra palabra o tipo.</p>
+ <noscript><p>Activa JavaScript para consultar el índice. Enable JavaScript to browse the directory.</p></noscript>
+</section>
+</main>
+<footer><span id="rights">© AstraeaSystem. Todos los derechos reservados.</span><a id="exegesis" href="../exegesis-biblica/">Ir a Exégesis</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+/* Type styles for editorial body text only. Scheme, UI and display lettering remain unchanged. */
+@font-face {
+ font-family: "DM Mono"; src: url("./dm-mono-Regular.woff2") format("woff2");
+ font-weight:400; font-style:normal; font-display:swap; size-adjust:95%;
+}
+@font-face {
+ font-family: "DM Mono"; src: url("./dm-mono-Regular_Italic.woff2") format("woff2");
+ font-weight:400; font-style:italic; font-display:swap; size-adjust:95%;
+}
+:where(main, [role="main"]) :is(p, dd, blockquote, figcaption, td, li:not(:has(:is(a, button, summary, h1, h2, h3, h4, h5, h6, [role="heading"])))):not(
+ :is(header, nav, footer, summary, h1, h2, h3, h4, h5, h6, [role="heading"], [role="status"], [role="alert"],
+     .motto, .header-motto, .header-motto-row, .consultation-motto-fold, .exe-scene-lema, .exe-scene-lema-row, .scripture-lab-motto,
+     [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], #finder) *
+):not(:has(:is(h1,h2,h3,h4,h5,h6,button,summary,header,nav,footer,[role="heading"],[class*="lema" i],[class*="motto" i]))):not(:is([role="status"], [role="alert"], [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], .status, .sum, .word)) {
+ font-family: "DM Mono", ui-monospace, monospace;
+ overflow-wrap:anywhere;
+}
+/* Descriptions in the oracle card lists are body copy, not menu labels. */
+:where(main) .oracle-module-links > li > small,
+:where(main) .workbench:has(.oracle-module-links) > details.motto > p:first-of-type:not([class*="motto" i]) {
+ font-family:"DM Mono", ui-monospace, monospace;
+ overflow-wrap:anywhere;
+}
