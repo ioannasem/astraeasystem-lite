@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="232" viewBox="0 0 640 232" role="img" aria-labelledby="title description">
+  <title id="title">יִהְיֶה · 10 + 5 + 10 + 5 = 30</title>
+  <desc id="description">Cuatro letras hebreas, en el orden de lectura, de derecha a izquierda: yod, he, yod, he. Hebrew reading order, from right to left: yod, he, yod, he.</desc>
+  <rect x="1" y="1" width="638" height="230" rx="22" fill="#152538" stroke="#607f99" stroke-width="2"/>
+  <path d="M512 37H130l11-6m-11 6 11 6" fill="none" stroke="#99b7d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#20354b" stroke="#607f99" stroke-width="1.25">
+    <rect x="118" y="55" width="92" height="104" rx="11"/>
+    <rect x="222" y="55" width="92" height="104" rx="11"/>
+    <rect x="326" y="55" width="92" height="104" rx="11"/>
+    <rect x="430" y="55" width="92" height="104" rx="11"/>
+  </g>
+  <!-- Hand-drawn teaching glyphs use vectors, with no external font dependency. -->
+  <g fill="#f3e7d0">
+    <path d="M-17 1h34v37h-6V7h-28zm0 15h6v22h-6z" transform="translate(164 70)"/>
+    <path d="M-9 1h17v18h-6V7H-9z" transform="translate(268 70)"/>
+    <path d="M-17 1h34v37h-6V7h-28zm0 15h6v22h-6z" transform="translate(372 70)"/>
+    <path d="M-9 1h17v18h-6V7H-9z" transform="translate(476 70)"/>
+  </g>
+  <g fill="#f7cf80" font-family="system-ui, sans-serif" font-size="24" font-weight="600" text-anchor="middle">
+    <text x="164" y="142">5</text><text x="268" y="142">10</text>
+    <text x="372" y="142">5</text><text x="476" y="142">10</text>
+    <text x="320" y="204" fill="#f3e7d0">10 + 5 + 10 + 5 = 30</text>
+  </g>
+</svg>

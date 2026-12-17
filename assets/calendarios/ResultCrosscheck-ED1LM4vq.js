@@ -1,0 +1,1 @@
+import{d as e,f as t}from"./calendarios-BXQYmeGK.js";var n=e();function r({topic:e,children:r}){let{t:i}=t();return(0,n.jsxs)(`p`,{className:`result-crosscheck`,"data-result-check":e,children:[(0,n.jsx)(`strong`,{children:i(`Compruébalo en tu resultado:`,`Check it in your result:`)}),` `,r]})}export{r as t};

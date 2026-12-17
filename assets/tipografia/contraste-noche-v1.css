@@ -1,0 +1,38 @@
+/* Dark-mode editorial surfaces only. Reference: neutral charcoal with warm off-white. */
+:root:is([data-theme="night"],[data-theme="dark"]) :where(main, [role="main"]) :is(#panel, .workbench, .consultation-workbench, .exe-box.exe-reading-pane, .exe-box.exe-trail, .detail-card.exe-section-method, .exe-source-path, .exe-local-source, .bib-entry, .bib-paths, .sumerian-box, .astronomia-lite-reading, .hand-reading, .result-reading, .result-reading-deepening, .result-reading-evidence, .card-note, .dream-note, .maya-result, .exe-audio-status),
+:root:is([data-theme="night"],[data-theme="dark"]) main:is(.workbench) {
+  background-color:#20201e;
+}
+:root:is([data-theme="night"],[data-theme="dark"]) :where(main, [role="main"]) :where(#panel, .workbench, .consultation-workbench, .exe-box.exe-reading-pane, .exe-box.exe-trail, .detail-card.exe-section-method, .exe-source-path, .exe-local-source, .bib-entry, .bib-paths, .sumerian-box, .astronomia-lite-reading, .hand-reading, .result-reading, .result-reading-deepening, .result-reading-evidence, .card-note, .dream-note, .maya-result, .exe-audio-status) :is(p, dd, blockquote, figcaption, td, li:not(:has(:is(a, button, summary, h1, h2, h3, h4, h5, h6, [role="heading"])))):not(
+ :is(header, nav, footer, summary, h1, h2, h3, h4, h5, h6, [role="heading"], [role="status"], [role="alert"],
+     .motto, .header-motto, .header-motto-row, .consultation-motto-fold, .exe-scene-lema, .exe-scene-lema-row, .scripture-lab-motto,
+     [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], #finder) *
+):not(:has(:is(h1,h2,h3,h4,h5,h6,button,summary,header,nav,footer,[role="heading"],[class*="lema" i],[class*="motto" i]))):not(:is([role="status"], [role="alert"], [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], .status, .sum, .word)),
+:root:is([data-theme="night"],[data-theme="dark"]) main:where(.workbench) :is(p, dd, blockquote, figcaption, td, li:not(:has(:is(a, button, summary, h1, h2, h3, h4, h5, h6, [role="heading"])))):not(
+ :is(header, nav, footer, summary, h1, h2, h3, h4, h5, h6, [role="heading"], [role="status"], [role="alert"],
+     .motto, .header-motto, .header-motto-row, .consultation-motto-fold, .exe-scene-lema, .exe-scene-lema-row, .scripture-lab-motto,
+     [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], #finder) *
+):not(:has(:is(h1,h2,h3,h4,h5,h6,button,summary,header,nav,footer,[role="heading"],[class*="lema" i],[class*="motto" i]))):not(:is([role="status"], [role="alert"], [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], .status, .sum, .word)),
+:root:is([data-theme="night"],[data-theme="dark"]) :where(main, [role="main"]) :is(.oracle-module-links > li > small, .workbench:has(.oracle-module-links) > details.motto > p:first-of-type:not([class*="motto" i])) {
+  color:#f4f3ef;
+}
+
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme]) :where(main, [role="main"]) :is(#panel, .workbench, .consultation-workbench, .exe-box.exe-reading-pane, .exe-box.exe-trail, .detail-card.exe-section-method, .exe-source-path, .exe-local-source, .bib-entry, .bib-paths, .sumerian-box, .astronomia-lite-reading, .hand-reading, .result-reading, .result-reading-deepening, .result-reading-evidence, .card-note, .dream-note, .maya-result, .exe-audio-status),
+:root:not([data-theme]) main:is(.workbench) {
+  background-color:#20201e;
+}
+:root:not([data-theme]) :where(main, [role="main"]) :where(#panel, .workbench, .consultation-workbench, .exe-box.exe-reading-pane, .exe-box.exe-trail, .detail-card.exe-section-method, .exe-source-path, .exe-local-source, .bib-entry, .bib-paths, .sumerian-box, .astronomia-lite-reading, .hand-reading, .result-reading, .result-reading-deepening, .result-reading-evidence, .card-note, .dream-note, .maya-result, .exe-audio-status) :is(p, dd, blockquote, figcaption, td, li:not(:has(:is(a, button, summary, h1, h2, h3, h4, h5, h6, [role="heading"])))):not(
+ :is(header, nav, footer, summary, h1, h2, h3, h4, h5, h6, [role="heading"], [role="status"], [role="alert"],
+     .motto, .header-motto, .header-motto-row, .consultation-motto-fold, .exe-scene-lema, .exe-scene-lema-row, .scripture-lab-motto,
+     [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], #finder) *
+):not(:has(:is(h1,h2,h3,h4,h5,h6,button,summary,header,nav,footer,[role="heading"],[class*="lema" i],[class*="motto" i]))):not(:is([role="status"], [role="alert"], [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], .status, .sum, .word)),
+:root:not([data-theme]) main:where(.workbench) :is(p, dd, blockquote, figcaption, td, li:not(:has(:is(a, button, summary, h1, h2, h3, h4, h5, h6, [role="heading"])))):not(
+ :is(header, nav, footer, summary, h1, h2, h3, h4, h5, h6, [role="heading"], [role="status"], [role="alert"],
+     .motto, .header-motto, .header-motto-row, .consultation-motto-fold, .exe-scene-lema, .exe-scene-lema-row, .scripture-lab-motto,
+     [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], #finder) *
+):not(:has(:is(h1,h2,h3,h4,h5,h6,button,summary,header,nav,footer,[role="heading"],[class*="lema" i],[class*="motto" i]))):not(:is([role="status"], [role="alert"], [class*="motto" i], [class*="lema" i], [class*="eyebrow" i], [class*="kicker" i], .status, .sum, .word)),
+:root:not([data-theme]) :where(main, [role="main"]) :is(.oracle-module-links > li > small, .workbench:has(.oracle-module-links) > details.motto > p:first-of-type:not([class*="motto" i])) {
+  color:#f4f3ef;
+}
+}

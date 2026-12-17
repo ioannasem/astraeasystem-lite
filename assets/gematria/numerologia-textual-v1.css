@@ -1,0 +1,9 @@
+.text-number-lab{margin-block:.45rem;color:var(--ink);overflow-wrap:anywhere}
+.text-number-lab summary{min-height:44px;font-weight:700}
+.text-number-lab label{display:block;font-weight:600}
+.text-number-lab textarea,.text-number-lab select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:.45rem;padding:.4rem;max-width:100%}
+.text-number-lab textarea{display:block;width:100%;resize:vertical;min-height:44px;margin-block:.28rem}
+.text-number-lab select{min-height:44px}
+.text-number-lab .tn-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.32rem;margin-block:.24rem}
+.text-number-lab h3{margin:.44rem 0 .2rem}
+.text-number-lab dd{margin-bottom:.2rem}
